@@ -1,0 +1,26 @@
+[
+  {
+    "servo_id": 1,
+    "name": "XL430-W250 #1",
+    "goal_position": 2500,
+    "profile_velocity": 100
+  },
+  {
+    "servo_id": 2,
+    "name": "XL430-W250 #2",
+    "goal_position": 2048,
+    "profile_velocity": 100
+  },
+  {
+    "servo_id": 3,
+    "name": "XL430-W250 #3",
+    "goal_position": 2048,
+    "profile_velocity": 100
+  },
+  {
+    "servo_id": 4,
+    "name": "XL430-W250 #4",
+    "goal_position": 2048,
+    "profile_velocity": 100
+  }
+]
